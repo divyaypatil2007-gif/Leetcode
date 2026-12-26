@@ -5,7 +5,7 @@ public:
         vector<bool>on(101,false);
         for(int num:bulbs)
         {
-            on[num] = !on[num];
+            on[num] = on[num]^1;
         }
         vector<int>ans;
         for(int i=1;i<=100;i++)
