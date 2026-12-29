@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/0049-group-anagrams) |
+| [0162-find-peak-element](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/0162-find-peak-element) |
 ## Hash Table
 |  |
 | ------- |
@@ -19,4 +20,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/0049-group-anagrams) |
+## Binary Search
+|  |
+| ------- |
+| [0162-find-peak-element](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/0162-find-peak-element) |
 <!---LeetCode Topics End-->
