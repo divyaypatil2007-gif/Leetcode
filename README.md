@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/0049-group-anagrams) |
+| [0520-detect-capital](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/0520-detect-capital) |
 ## Sorting
 |  |
 | ------- |
