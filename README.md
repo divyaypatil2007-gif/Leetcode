@@ -10,16 +10,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/0049-group-anagrams) |
+| [0242-valid-anagram](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/0242-valid-anagram) |
 ## String
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/0049-group-anagrams) |
+| [0242-valid-anagram](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/0242-valid-anagram) |
 | [0520-detect-capital](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/0520-detect-capital) |
 | [2129-capitalize-the-title](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/2129-capitalize-the-title) |
 ## Sorting
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/0049-group-anagrams) |
+| [0242-valid-anagram](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/0242-valid-anagram) |
 ## Binary Search
 |  |
 | ------- |
