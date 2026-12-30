@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/0242-valid-anagram) |
 | [0520-detect-capital](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/0520-detect-capital) |
 | [2129-capitalize-the-title](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/2129-capitalize-the-title) |
+| [2390-removing-stars-from-a-string](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/2390-removing-stars-from-a-string) |
 ## Sorting
 |  |
 | ------- |
@@ -27,4 +28,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0162-find-peak-element](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/0162-find-peak-element) |
+## Stack
+|  |
+| ------- |
+| [2390-removing-stars-from-a-string](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/2390-removing-stars-from-a-string) |
+## Simulation
+|  |
+| ------- |
+| [2390-removing-stars-from-a-string](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/2390-removing-stars-from-a-string) |
 <!---LeetCode Topics End-->
