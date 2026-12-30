@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/0242-valid-anagram) |
 | [0520-detect-capital](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/0520-detect-capital) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2129-capitalize-the-title](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/2129-capitalize-the-title) |
 | [2390-removing-stars-from-a-string](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/2390-removing-stars-from-a-string) |
 ## Sorting
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2390-removing-stars-from-a-string](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/2390-removing-stars-from-a-string) |
 ## Simulation
 |  |
