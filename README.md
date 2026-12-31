@@ -7,11 +7,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/0049-group-anagrams) |
 | [0162-find-peak-element](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/0162-find-peak-element) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
+| [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## Hash Table
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/0242-valid-anagram) |
+| [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## String
 |  |
 | ------- |
@@ -39,4 +41,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2390-removing-stars-from-a-string](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/2390-removing-stars-from-a-string) |
+## Bit Manipulation
+|  |
+| ------- |
+| [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 <!---LeetCode Topics End-->
