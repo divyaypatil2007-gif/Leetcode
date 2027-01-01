@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/0049-group-anagrams) |
 | [0162-find-peak-element](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/0162-find-peak-element) |
+| [0169-majority-element](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/0217-contains-duplicate) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1512-number-of-good-pairs](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/1512-number-of-good-pairs) |
@@ -14,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/0049-group-anagrams) |
+| [0169-majority-element](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/0242-valid-anagram) |
 | [1512-number-of-good-pairs](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/1512-number-of-good-pairs) |
@@ -31,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/0049-group-anagrams) |
+| [0169-majority-element](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/0242-valid-anagram) |
 ## Binary Search
@@ -57,5 +60,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/0169-majority-element) |
 | [1512-number-of-good-pairs](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/1512-number-of-good-pairs) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
