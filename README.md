@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/0229-majority-element-ii) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1512-number-of-good-pairs](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/1512-number-of-good-pairs) |
+| [1816-truncate-sentence](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/1816-truncate-sentence) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## Hash Table
 |  |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/0242-valid-anagram) |
 | [0520-detect-capital](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/0520-detect-capital) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1816-truncate-sentence](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/1816-truncate-sentence) |
 | [2129-capitalize-the-title](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/2129-capitalize-the-title) |
 | [2390-removing-stars-from-a-string](https://github.com/divyaypatil2007-gif/Leetcode/tree/master/2390-removing-stars-from-a-string) |
 ## Sorting
